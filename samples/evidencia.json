@@ -1,0 +1,14 @@
+{
+  "topico": "rag",
+  "tarefas_total": 3,
+  "tarefas_concluidas": 3,
+  "retries": 0,
+  "review_score": 1.0,
+  "verdict": "approved",
+  "aprovacoes": 1,
+  "negacoes": 0,
+  "artigo_chars": 1127,
+  "salvo_em": "outputs\\artigo_c2c74391.md",
+  "wall_time_ms": 8,
+  "erros": []
+}

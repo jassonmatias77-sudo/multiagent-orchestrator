@@ -1,0 +1,7 @@
+{"event": "task_start", "id": "cfe0c5fb10f5", "kind": "research", "attempt": 1, "ts": 1797227103.9345484}
+{"event": "task_end", "id": "cfe0c5fb10f5", "kind": "research", "ok": true, "error": null, "ts": 1797227103.935549}
+{"event": "task_start", "id": "2cb3a63b4aad", "kind": "write", "attempt": 1, "ts": 1797227103.9365475}
+{"event": "task_end", "id": "2cb3a63b4aad", "kind": "write", "ok": true, "error": null, "ts": 1797227103.9385743}
+{"event": "task_start", "id": "e50d0a12dc99", "kind": "review", "attempt": 1, "ts": 1797227103.9395785}
+{"event": "task_end", "id": "e50d0a12dc99", "kind": "review", "ok": true, "error": null, "ts": 1797227103.9405794}
+{"event": "run_end", "topic": "agentes", "tasks_done": 3, "retries": 0, "wall_time_ms": 7, "errors": [], "ts": 1797227103.9421153}

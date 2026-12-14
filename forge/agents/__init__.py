@@ -1,0 +1,1 @@
+"""Agentes especializados. Cada um declara o Kind que sabe executar."""
